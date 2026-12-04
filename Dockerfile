@@ -11,8 +11,7 @@ LABEL maintainer="thelamer"
 
 # app title
 ENV TITLE=PPSSPP \
-    PIXELFLUX_WAYLAND=true \
-    NO_DECOR=true
+    PIXELFLUX_WAYLAND=true
 
 RUN \
   echo "**** add icon ****" && \
